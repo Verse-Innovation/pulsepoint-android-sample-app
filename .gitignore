@@ -1,0 +1,26 @@
+# Local configuration — contains SDK path and API keys, never commit
+local.properties
+
+# Gradle build cache and wrapper caches
+.gradle/
+build/
+
+# Android Studio / IntelliJ generated files
+*.iml
+.idea/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Kotlin build outputs
+.kotlin/
+
+# Log files
+*.log
+
+# Keystore files (never commit private keys)
+*.jks
+*.keystore
+key.properties
+

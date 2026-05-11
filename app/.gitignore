@@ -1,0 +1,35 @@
+# Build artifacts
+/build/
+*.apk
+*.aar
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# IDE
+.idea/
+*.iml
+.navigation/
+
+# Google Services
+google-services.json
+
+# Keystore files
+*.jks
+*.keystore
+key.properties
+
+# Native builds
+.externalNativeBuild
+.cxx/
+
+# Proguard
+*.pro
+
+# Lint
+lint-results*.xml
+
+# Misc
+.DS_Store
+*.log
